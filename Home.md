@@ -1,6 +1,6 @@
-<p align="center"> Welcome to the </p>
+<p align="center"> Welcome to </p>
 <p align="center">
-<img src="https://github.com/14030598/bedu-team10-arte/blob/master/assets/logo.jpeg" alt="Logo artline" width="70%"></p>
+<img src="https://github.com/miuclara91/artline-react/blob/master/src/assets/coloredLogo.png" alt="Logo artline" width="70%"></p>
 <br>
 
 ### Integrantes
