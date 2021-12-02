@@ -5,7 +5,6 @@
 
 ### Integrantes
 
-* Delia Anahí Venegas Amador :woman:
 * Estefanía Cervantes Lara :woman:
 * Magda Lucia Hernández Solis :woman:
 * Edgar Hernández Luna :man:
